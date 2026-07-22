@@ -5,3 +5,7 @@ __pycache__/
 .pytest_cache/
 cc_profiler_out/
 cc_profiler2_out/
+.DS_Store
+.env
+.env.*
+*.log
